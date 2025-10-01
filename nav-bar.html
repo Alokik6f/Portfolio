@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+        integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/fontawesome.min.css"
+        integrity="sha512-B46MVOJpI6RBsdcU307elYeStF2JKT87SsHZfRSkjVi4/iZ3912zXi45X5/CBr/GbCyLx6M1GQtTKYRd52Jxgw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./nav-bar.css" />
+</head>
+
+<body>
+    <div class="main-box">
+        <div class="logo">
+            <h1>Aloukik's Portfolio</h1>
+        </div>
+        <div class="nav-bar">
+            <ul>
+                <li><a href="./nav-bar.html">HOME</a></li>
+                <li><a href="./about.html">ABOUT</a></li>
+                <li><a href="./blog.html">BLOG</a></li>
+                <li><a href="./contact.html">CONTACT</a></li>
+            </ul>
+        </div>
+        <div class="media-icon">
+            <i class="fa-brands fa-square-facebook"></i>
+            <i class="fa-brands fa-square-instagram"></i>
+            <i class="fa-brands fa-square-twitter"></i>
+        </div>
+
+    </div>
+    <div class="main-slider">
+        <div class="slider-text">
+            <div>
+                <h1>Front-end Development Intern</h1>
+                <p>Electronics and Communication.</p>
+                <p>My primary mode of living is focused internally. I prefer to explore and focus on hidden meanings and
+                    future possibilities.</p>
+                <p></p>
+            </div>
+        </div>
+
+        <div class="slider-image">
+            <section class="projects">
+                <h2>Projects</h2>
+                <div class="grid">
+                    <div class="card">
+                        <img src="https://via.placeholder.com/400x300?text=Proj+1" alt="Project 1">
+                        <div class="info">
+                            <h3>Project One</h3>
+                            <p>A brief description of project one.</p>
+                            <a href="#">View</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="https://via.placeholder.com/400x300?text=Proj+2" alt="Project 2">
+                        <div class="info">
+                            <h3>Project Two</h3>
+                            <p>A brief description of project two.</p>
+                            <a href="#">View</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="https://via.placeholder.com/400x300?text=Proj+3" alt="Project 3">
+                        <div class="info">
+                            <h3>Project Three</h3>
+                            <p>A brief description of project three.</p>
+                            <a href="#">View</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+
+    </div>
+
+
+
+    </div>
+
+    <div class="left-box">
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+
+    <button onclick="myFunction()">Toggle dark mode</button>
+    <script>
+        function myFunction() {
+            var element = document.body;
+            element.classList.toggle("dark-mode");
+        }
+    </script>
+
+</body>
+
+</html>
